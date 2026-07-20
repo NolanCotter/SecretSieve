@@ -1,0 +1,34 @@
+[package]
+name = "secretsieve"
+description = "Fast streaming secret redaction for CI logs and text"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[[bin]]
+name = "secretsieve"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+globset.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+walkdir.workspace = true
+secretsieve-core = { path = "../secretsieve-core" }
+secretsieve-rules = { path = "../secretsieve-rules" }
+secretsieve-report = { path = "../secretsieve-report" }
+
+[dev-dependencies]
+tempfile.workspace = true
+criterion = { version = "0.5", default-features = false }
+
+[[bench]]
+name = "streaming"
+harness = false

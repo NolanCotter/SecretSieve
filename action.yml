@@ -1,0 +1,20 @@
+name: SecretSieve
+description: Scan CI artifacts or working-tree files without exposing matched values.
+inputs:
+  paths:
+    description: Files or directories to scan.
+    required: true
+  config:
+    description: Optional TOML configuration path.
+    required: false
+  github-annotations:
+    description: Emit GitHub Actions annotations.
+    required: false
+    default: "true"
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        cargo install --path "${{ github.action_path }}/crates/secretsieve-cli" --locked
+        secretsieve scan ${{ inputs.paths }} ${{ inputs.config && format('--config {0}', inputs.config) || '' }} ${{ inputs.github-annotations == 'true' && '--github-annotations' || '' }}

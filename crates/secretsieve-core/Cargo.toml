@@ -1,0 +1,12 @@
+[package]
+name = "secretsieve-core"
+description = "Streaming, lossless redaction primitives for SecretSieve"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+regex.workspace = true
+serde.workspace = true
+thiserror.workspace = true

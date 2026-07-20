@@ -1,0 +1,4 @@
+# These are documentation-like examples, not credentials.
+password = <replace-me>
+Authorization: Bearer <example-value>
+https://user:<example-value>@example.invalid/path
