@@ -2,6 +2,7 @@
 name = "secretsieve-rules"
 description = "Auditable built-in SecretSieve detectors and configuration"
 version.workspace = true
+repository.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true

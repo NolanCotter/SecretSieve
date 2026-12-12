@@ -2,6 +2,7 @@
 name = "secretsieve-report"
 description = "Safe SecretSieve JSON and SARIF reporting"
 version.workspace = true
+repository.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
