@@ -8,8 +8,8 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 license = "Apache-2.0"
-repository = "https://github.com/example/secretsieve"
-homepage = "https://github.com/example/secretsieve"
+repository = "https://github.com/NolanCotter/SecretSieve"
+homepage = "https://github.com/NolanCotter/SecretSieve"
 keywords = ["security", "secrets", "redaction", "ci"]
 categories = ["command-line-utilities", "development-tools"]
 

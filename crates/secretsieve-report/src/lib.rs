@@ -109,7 +109,7 @@ pub fn sarif(findings: &[Finding]) -> Result<String, serde_json::Error> {
             tool: Tool {
                 driver: Driver {
                     name: "SecretSieve",
-                    information_uri: "https://github.com/example/secretsieve",
+                    information_uri: "https://github.com/NolanCotter/SecretSieve",
                     rules,
                 },
             },
